@@ -1,4 +1,4 @@
----
+https://www.netify.ai/products/netify-data-feeds/ip-api---
 title: GitHub Copilot policies to control availability of features and models
 shortTitle: Policies
 allowTitleToDifferFromFilename: true
